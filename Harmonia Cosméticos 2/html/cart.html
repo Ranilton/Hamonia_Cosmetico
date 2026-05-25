@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - Harmonia Cosméticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="../index.html" class="logo"><span class="logo__mark" aria-hidden="true"></span><span class="logo__text">Harmonia</span></a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="mobileMenu">
+                <li><a href="../index.html" class="nav-link">Início</a></li>
+                <li><a href="catalog.html" class="nav-link">Catálogo</a></li>
+                <li><a href="about.html" class="nav-link">Sobre</a></li>
+                <li><a href="contact.html" class="nav-link">Contato</a></li>
+                <li><button id="cartBtn" class="cart-btn">🛒 <span id="cartCount">0</span></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Carrinho -->
+    <section style="padding: 3rem 0; min-height: 60vh;">
+        <div class="container">
+            <h2>Seu Carrinho</h2>
+            
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-top: 2rem;">
+                <!-- Itens do Carrinho -->
+                <div>
+                    <div id="cartItems"></div>
+                </div>
+
+                <!-- Resumo do Pedido -->
+                <div>
+                    <div class="cart-summary">
+                        <h3 style="color: #2e473e; margin-bottom: 1rem;">Resumo do Pedido</h3>
+                        <div class="summary-item">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">R$ 0.00</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Frete:</span>
+                            <span id="shipping">R$ 0.00</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span>Total:</span>
+                            <span id="total">R$ 0.00</span>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 1.5rem; padding: 1rem;" onclick="checkout()">Prosseguir para Checkout</button>
+                        <a href="catalog.html" class="btn btn-outline" style="width: 100%; margin-top: 0.5rem; padding: 1rem; text-align: center; display: block;">Continuar Comprando</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Harmonia Cosméticos</h3>
+                    <p>Beleza natural e tradicional em perfeita harmonia.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li><a href="../index.html">Início</a></li>
+                        <li><a href="catalog.html">Catálogo</a></li>
+                        <li><a href="about.html">Sobre</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="catalog.html?category=Cremes">Cremes</a></li>
+                        <li><a href="catalog.html?category=Hidratantes">Hidratantes</a></li>
+                        <li><a href="catalog.html?category=Séruns">Séruns</a></li>
+                        <li><a href="catalog.html?category=Máscaras">Máscaras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociais</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harmonia Cosméticos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/shared.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonia Cosméticos - Beleza Natural e Tradicional</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="#" class="logo">🍃 Harmonia</a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#bestsellers" class="nav-link">Mais Vendidos</a></li>
+                <li><a href="#catalog" class="nav-link">Catálogo</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+                <li>
+                    <button class="cart-btn" id="cartBtn">
+                        🛒 <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content hero-tradicional">
+                <h1>Luxo Tradicional</h1>
+                <p>Cosméticos premium que combinam a elegância clássica com a sofisticação moderna. Cuidado excepcional para a sua beleza.</p>
+                <button class="btn btn-primary" onclick="filterProducts('tradicional')">Explorar Coleção</button>
+            </div>
+            <div class="hero-content hero-natural">
+                <h1>Pureza Natural</h1>
+                <p>Cosméticos naturais e orgânicos, livres de químicos agressivos. Beleza que respeita a natureza e sua pele.</p>
+                <button class="btn btn-secondary" onclick="filterProducts('natural')">Descobrir Produtos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Mais Vendidos -->
+    <section class="bestsellers" id="bestsellers">
+        <div class="container">
+            <h2>Mais Vendidos</h2>
+            <p class="section-subtitle">Descubra os produtos favoritos dos nossos clientes. Qualidade comprovada e resultados excepcionais.</p>
+            <div class="products-grid" id="bestsellersGrid">
+                <!-- Produtos mais vendidos serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Catálogo -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <h2>Catálogo Completo</h2>
+            <p class="section-subtitle">Explore nossa coleção completa de cosméticos premium, tradicionais e naturais.</p>
+            
+            <!-- Filtros -->
+            <div class="filters">
+                <div class="filter-group">
+                    <label>Linha:</label>
+                    <div class="filter-options">
+                        <label><input type="radio" name="line" value="all" checked onchange="applyFilters()"> Todas</label>
+                        <label><input type="radio" name="line" value="tradicional" onchange="applyFilters()"> Tradicional</label>
+                        <label><input type="radio" name="line" value="natural" onchange="applyFilters()"> Natural & Orgânico</label>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Categoria:</label>
+                    <div class="filter-options">
+                        <label><input type="radio" name="category" value="all" checked onchange="applyFilters()"> Todas</label>
+                        <label><input type="radio" name="category" value="Cremes" onchange="applyFilters()"> Cremes</label>
+                        <label><input type="radio" name="category" value="Hidratantes" onchange="applyFilters()"> Hidratantes</label>
+                        <label><input type="radio" name="category" value="Limpadores" onchange="applyFilters()"> Limpadores</label>
+                        <label><input type="radio" name="category" value="Máscaras" onchange="applyFilters()"> Máscaras</label>
+                        <label><input type="radio" name="category" value="Séruns" onchange="applyFilters()"> Séruns</label>
+                        <label><input type="radio" name="category" value="Tônicos" onchange="applyFilters()"> Tônicos</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Produtos -->
+            <div class="products-grid" id="catalogGrid">
+                <!-- Produtos serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Sobre Harmonia</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>A Harmonia Cosméticos foi fundada com a missão de oferecer beleza de qualidade premium, respeitando tanto a tradição quanto a natureza.</p>
+                    <p>Acreditamos que a verdadeira beleza vem da harmonia entre ingredientes cuidadosamente selecionados e fórmulas inovadoras.</p>
+                    <p>Cada produto é desenvolvido com rigor científico e paixão pela excelência, garantindo resultados visíveis e um cuidado responsável com o meio ambiente.</p>
+                </div>
+                <div class="about-values">
+                    <div class="value-item">
+                        <h3>Qualidade</h3>
+                        <p>Ingredientes premium selecionados</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Sustentabilidade</h3>
+                        <p>Respeito ao meio ambiente</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Inovação</h3>
+                        <p>Fórmulas avançadas e eficazes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>contato@harmonia.com.br</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📱 Telefone</h3>
+                        <p>(11) 3000-0000</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📍 Endereço</h3>
+                        <p>Rua da Beleza, 123 - São Paulo, SP</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕐 Horário</h3>
+                        <p>Seg-Sex: 9h às 18h<br>Sab: 10h às 16h</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal do Carrinho -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Seu Carrinho</h2>
+                <button class="close-btn" onclick="closeCart()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <!-- Itens do carrinho serão inseridos aqui -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-summary">
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">R$ 0.00</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Frete:</span>
+                        <span id="shipping">Grátis</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="total">R$ 0.00</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="checkout()">Prosseguir para Checkout</button>
+                <button class="btn btn-outline" onclick="closeCart()">Continuar Comprando</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Detalhes do Produto -->
+    <div class="modal" id="productModal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2 id="productTitle"></h2>
+                <button class="close-btn" onclick="closeProductModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="product-detail">
+                    <div class="product-image">
+                        <img id="productImage" src="" alt="">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span id="productRating"></span>
+                            <span id="productReviews"></span>
+                        </div>
+                        <p id="productDescription"></p>
+                        <div class="product-ingredients">
+                            <h3>Ingredientes Principais:</h3>
+                            <ul id="ingredientsList"></ul>
+                        </div>
+                        <div class="product-benefits">
+                            <h3>Benefícios:</h3>
+                            <ul id="benefitsList"></ul>
+                        </div>
+                        <div class="product-usage">
+                            <h3>Como Usar:</h3>
+                            <p id="usageText"></p>
+                        </div>
+                        <div class="product-price">
+                            <span id="productPrice"></span>
+                        </div>
+                        <button class="btn btn-primary" onclick="addToCartFromModal()">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Harmonia Cosméticos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#catalog">Catálogo</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="#catalog">Cremes</a></li>
+                        <li><a href="#catalog">Hidratantes</a></li>
+                        <li><a href="#catalog">Séruns</a></li>
+                        <li><a href="#catalog">Máscaras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociais</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harmonia Cosméticos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

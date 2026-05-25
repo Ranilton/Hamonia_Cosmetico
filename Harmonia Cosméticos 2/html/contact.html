@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Harmonia Cosméticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="../index.html" class="logo"><span class="logo__mark" aria-hidden="true"></span><span class="logo__text">Harmonia</span></a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="mobileMenu">
+                <li><a href="../index.html" class="nav-link">Início</a></li>
+                <li><a href="catalog.html" class="nav-link">Catálogo</a></li>
+                <li><a href="about.html" class="nav-link">Sobre</a></li>
+                <li><a href="contact.html" class="nav-link">Contato</a></li>
+                <li><button id="cartBtn" class="cart-btn">🛒 <span id="cartCount">0</span></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contato -->
+    <section class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="section-subtitle">Temos prazer em ouvir você. Envie uma mensagem ou entre em contato conosco.</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:contato@harmonia.com.br" style="color: #6b7f63; text-decoration: none;">contato@harmonia.com.br</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📱 Telefone</h3>
+                        <p><a href="tel:+551130000000" style="color: #6b7f63; text-decoration: none;">(11) 3000-0000</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📍 Endereço</h3>
+                        <p>Rua da Beleza, 123<br>São Paulo, SP 01234-567<br>Brasil</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕐 Horário de Funcionamento</h3>
+                        <p>Segunda a Sexta: 9h às 18h<br>Sábado: 10h às 16h<br>Domingo: Fechado</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <textarea placeholder="Sua Mensagem" rows="6" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="padding: 1rem;">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Redes Sociais -->
+    <section style="background-color: #2e473e; color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 1rem;">Siga-nos nas Redes Sociais</h2>
+            <div style="display: flex; justify-content: center; gap: 2rem; margin-top: 1.5rem;">
+                <a href="#" style="color: #c7a77d; text-decoration: none; font-size: 1.2rem;">📱 Instagram</a>
+                <a href="#" style="color: #c7a77d; text-decoration: none; font-size: 1.2rem;">👍 Facebook</a>
+                <a href="#" style="color: #c7a77d; text-decoration: none; font-size: 1.2rem;">🎵 TikTok</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Harmonia Cosméticos</h3>
+                    <p>Beleza natural e tradicional em perfeita harmonia.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li><a href="../index.html">Início</a></li>
+                        <li><a href="catalog.html">Catálogo</a></li>
+                        <li><a href="about.html">Sobre</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="catalog.html?category=Cremes">Cremes</a></li>
+                        <li><a href="catalog.html?category=Hidratantes">Hidratantes</a></li>
+                        <li><a href="catalog.html?category=Séruns">Séruns</a></li>
+                        <li><a href="catalog.html?category=Máscaras">Máscaras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociais</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harmonia Cosméticos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/shared.js"></script>
+    <script src="../js/contact.js"></script>
+</body>
+</html>
+

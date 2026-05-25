@@ -1,0 +1,244 @@
+{
+  "products": [
+    {
+      "id": "trad-001",
+      "name": "Sérum Facial Premium",
+      "category": "Séruns",
+      "line": "tradicional",
+      "price": 189.90,
+      "rating": 4.5,
+      "reviews": 234,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Sérum concentrado com ingredientes luxuosos para revitalização profunda. Fórmula avançada que penetra nas camadas mais profundas da pele.",
+      "mainIngredients": ["Ácido Hialurônico", "Vitamina C Estabilizada"],
+      "benefits": [
+        "Hidratação profunda",
+        "Reduz rugas e linhas de expressão",
+        "Aumenta luminosidade",
+        "Rejuvenescimento da pele"
+      ],
+      "howToUse": "Aplique 2-3 gotas no rosto limpo e seco, massageando suavemente. Use de manhã e à noite antes do hidratante."
+    },
+    {
+      "id": "trad-002",
+      "name": "Creme Noturno Luxo",
+      "category": "Cremes",
+      "line": "tradicional",
+      "price": 245.00,
+      "rating": 4.7,
+      "reviews": 312,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Fórmula enriquecida que trabalha durante a noite para renovação da pele. Textura luxuosa que deixa a pele macia e radiante.",
+      "mainIngredients": ["Retinol Puro", "Peptídeos"],
+      "benefits": [
+        "Regeneração celular",
+        "Reduz manchas e cicatrizes",
+        "Textura mais macia",
+        "Efeito anti-idade"
+      ],
+      "howToUse": "Aplique uma quantidade generosa no rosto limpo antes de dormir. Use 3-4 vezes por semana para melhores resultados."
+    },
+    {
+      "id": "trad-003",
+      "name": "Máscara Facial Ouro",
+      "category": "Máscaras",
+      "line": "tradicional",
+      "price": 165.00,
+      "rating": 4.4,
+      "reviews": 189,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Tratamento intensivo com ouro coloidal para brilho e vitalidade. Efeito lifting e iluminador imediato.",
+      "mainIngredients": ["Ouro Coloidal", "Caviar Preto"],
+      "benefits": [
+        "Efeito lifting imediato",
+        "Ilumina a pele",
+        "Aumenta elasticidade",
+        "Reduz poros"
+      ],
+      "howToUse": "Aplique uma camada generosa no rosto limpo. Deixe agir por 15-20 minutos e remova com água morna."
+    },
+    {
+      "id": "trad-004",
+      "name": "Limpador Facial Premium",
+      "category": "Limpadores",
+      "line": "tradicional",
+      "price": 125.00,
+      "rating": 4.3,
+      "reviews": 145,
+      "bestseller": false,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Limpeza profunda e delicada que remove impurezas sem ressecar a pele. Fórmula suave com óleos essenciais premium.",
+      "mainIngredients": ["Óleos Essenciais", "Água de Rosa"],
+      "benefits": [
+        "Remove maquiagem e impurezas",
+        "Não resseca",
+        "Aroma sofisticado",
+        "Prepara a pele para tratamentos"
+      ],
+      "howToUse": "Aplique no rosto úmido, massageie suavemente e enxague com água morna. Use de manhã e à noite."
+    },
+    {
+      "id": "trad-005",
+      "name": "Tônico Facial Luxo",
+      "category": "Tônicos",
+      "line": "tradicional",
+      "price": 135.00,
+      "rating": 4.2,
+      "reviews": 98,
+      "bestseller": false,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Tônico equilibrante que prepara a pele para os próximos passos da rotina. Aroma sofisticado e textura refrescante.",
+      "mainIngredients": ["Extrato de Rosas", "Glicerina Vegetal"],
+      "benefits": [
+        "Equilibra pH da pele",
+        "Prepara para hidratante",
+        "Aroma relaxante",
+        "Textura refrescante"
+      ],
+      "howToUse": "Aplique com algodão após limpeza. Deixe secar naturalmente antes de aplicar o próximo produto."
+    },
+    {
+      "id": "trad-006",
+      "name": "Hidratante Facial Supremo",
+      "category": "Hidratantes",
+      "line": "tradicional",
+      "price": 210.00,
+      "rating": 4.6,
+      "reviews": 267,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Hidratação intensiva com ingredientes premium. Deixa a pele macia, luminosa e protegida o dia todo.",
+      "mainIngredients": ["Ácido Hialurônico", "Ceramidas"],
+      "benefits": [
+        "Hidratação 24 horas",
+        "Aumenta luminosidade",
+        "Protege contra agressões",
+        "Textura aveludada"
+      ],
+      "howToUse": "Aplique no rosto e pescoço após tônico e sérum. Use de manhã e à noite para melhores resultados."
+    },
+    {
+      "id": "nat-001",
+      "name": "Limpador Orgânico",
+      "category": "Limpadores",
+      "line": "natural",
+      "price": 89.90,
+      "rating": 4.5,
+      "reviews": 201,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Limpeza suave com óleos essenciais naturais, sem resíduos químicos. Certificado orgânico e vegano.",
+      "mainIngredients": ["Óleo de Coco", "Chá Verde"],
+      "benefits": [
+        "100% natural e orgânico",
+        "Remove impurezas suavemente",
+        "Vegano e cruelty-free",
+        "Aroma natural agradável"
+      ],
+      "howToUse": "Aplique no rosto úmido, massageie por 1 minuto e enxague bem. Use diariamente."
+    },
+    {
+      "id": "nat-002",
+      "name": "Hidratante Vegano",
+      "category": "Hidratantes",
+      "line": "natural",
+      "price": 125.00,
+      "rating": 4.6,
+      "reviews": 289,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Fórmula 100% vegetal com ingredientes certificados e sustentáveis. Hidratação duradoura e natural.",
+      "mainIngredients": ["Óleo de Jojoba", "Aloe Vera"],
+      "benefits": [
+        "100% vegano",
+        "Ingredientes sustentáveis",
+        "Hidratação duradoura",
+        "Absorção rápida"
+      ],
+      "howToUse": "Aplique uma quantidade pequena no rosto após limpeza. Deixe absorver naturalmente."
+    },
+    {
+      "id": "nat-003",
+      "name": "Tônico Herbal",
+      "category": "Tônicos",
+      "line": "natural",
+      "price": 79.90,
+      "rating": 4.3,
+      "reviews": 156,
+      "bestseller": false,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Preparado com extratos de plantas medicinais para equilíbrio natural. Sem álcool, apenas ingredientes puros.",
+      "mainIngredients": ["Extrato de Hortelã", "Extrato de Sálvia"],
+      "benefits": [
+        "Equilíbrio natural",
+        "Sem álcool",
+        "Aroma herbal relaxante",
+        "Ingredientes puros"
+      ],
+      "howToUse": "Aplique com algodão após limpeza. Use 2 vezes ao dia para melhores resultados."
+    },
+    {
+      "id": "nat-004",
+      "name": "Sérum Natural Revitalizante",
+      "category": "Séruns",
+      "line": "natural",
+      "price": 135.00,
+      "rating": 4.5,
+      "reviews": 223,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Sérum com óleos essenciais naturais que revitaliza e nutre a pele. Aroma terapêutico e efeito relaxante.",
+      "mainIngredients": ["Óleo de Rosa Mosqueta", "Vitamina E Natural"],
+      "benefits": [
+        "Revitalização natural",
+        "Aroma terapêutico",
+        "Nutrição profunda",
+        "Efeito anti-inflamatório"
+      ],
+      "howToUse": "Aplique 2-3 gotas no rosto limpo. Massageie suavemente e deixe absorver completamente."
+    },
+    {
+      "id": "nat-005",
+      "name": "Máscara Facial Argila Verde",
+      "category": "Máscaras",
+      "line": "natural",
+      "price": 95.00,
+      "rating": 4.4,
+      "reviews": 112,
+      "bestseller": false,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Máscara detoxificante com argila verde pura. Remove impurezas e deixa a pele fresca e radiante.",
+      "mainIngredients": ["Argila Verde", "Mel Orgânico"],
+      "benefits": [
+        "Detoxificação profunda",
+        "Remove impurezas",
+        "Deixa pele radiante",
+        "Efeito purificante"
+      ],
+      "howToUse": "Aplique uma camada generosa no rosto limpo. Deixe agir por 10-15 minutos e remova com água morna."
+    },
+    {
+      "id": "nat-006",
+      "name": "Creme Noturno Natural",
+      "category": "Cremes",
+      "line": "natural",
+      "price": 155.00,
+      "rating": 4.5,
+      "reviews": 178,
+      "bestseller": true,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "description": "Creme noturno com ingredientes 100% naturais para regeneração da pele. Textura leve e absorção rápida.",
+      "mainIngredients": ["Óleo de Amêndoa", "Extrato de Camomila"],
+      "benefits": [
+        "Regeneração natural",
+        "100% natural",
+        "Textura leve",
+        "Absorção rápida"
+      ],
+      "howToUse": "Aplique antes de dormir no rosto limpo. Use diariamente para melhores resultados."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Harmonia Cosméticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="../index.html" class="logo"><span class="logo__mark" aria-hidden="true"></span><span
+                        class="logo__text">Harmonia</span></a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="mobileMenu">
+                <li><a href="../index.html" class="nav-link">Início</a></li>
+                <li><a href="catalog.html" class="nav-link">Catálogo</a></li>
+                <li><a href="about.html" class="nav-link">Sobre</a></li>
+                <li><a href="contact.html" class="nav-link">Contato</a></li>
+                <li><button id="cartBtn" class="cart-btn">🛒 <span id="cartCount">0</span></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Catálogo -->
+    <section id="catalog">
+        <div class="container">
+            <h2>Catálogo Completo</h2>
+            <p class="section-subtitle">Explore nossa coleção completa de cosméticos premium, tradicionais e naturais.
+            </p>
+
+            <button type="button" class="catalog-section-toggle" id="catalogSectionToggle" aria-expanded="false"
+                aria-controls="catalogContent">
+                <span>Mostrar catálogo</span>
+                <span class="catalog-section-toggle__icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="catalog-layout" id="catalogContent">
+                <!-- Filtros -->
+                <div class="catalog-sidebar">
+                    <button type="button" class="filters-toggle" id="filtersToggle" aria-expanded="false"
+                        aria-controls="catalogFilters">
+                        <span>Filtros</span>
+                        <span class="filters-toggle__icon" aria-hidden="true"></span>
+                    </button>
+                    <aside class="filters" id="catalogFilters" aria-label="Filtros do catálogo">
+                        <div class="filter-group">
+                            <label>Linha:</label>
+                            <div class="filter-options">
+                                <label>
+                                    <input type="radio" name="line" value="all" checked onchange="applyFilters()">
+                                    Todas
+                                </label>
+                                <label>
+                                    <input type="radio" name="line" value="tradicional" onchange="applyFilters()">
+                                    Tradicional
+                                </label>
+                                <label>
+                                    <input type="radio" name="line" value="natural" onchange="applyFilters()">
+                                    Natural & Orgânico
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <label>Categoria:</label>
+                            <div class="filter-options">
+                                <label>
+                                    <input type="radio" name="category" value="all" checked onchange="applyFilters()">
+                                    Todas
+                                </label>
+                                <label>
+                                    <input type="radio" name="category" value="Cremes" onchange="applyFilters()">
+                                    Cremes
+                                </label>
+                                <label>
+                                    <input type="radio" name="category" value="Hidratantes" onchange="applyFilters()">
+                                    Hidratantes
+                                </label>
+                                <label>
+                                    <input type="radio" name="category" value="Limpadores" onchange="applyFilters()">
+                                    Limpadores
+                                </label>
+                                <label>
+                                    <input type="radio" name="category" value="Máscaras" onchange="applyFilters()">
+                                    Máscaras
+                                </label>
+                                <label>
+                                    <input type="radio" name="category" value="Séruns" onchange="applyFilters()">
+                                    Séruns
+                                </label>
+                                <label>
+                                    <input type="radio" name="category" value="Tônicos" onchange="applyFilters()">
+                                    Tônicos
+                                </label>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+
+                <!-- Grid de Produtos -->
+                <div class="products-grid catalog-products" id="catalogGrid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Harmonia Cosméticos</h3>
+                    <p>Beleza natural e tradicional em perfeita harmonia.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li><a href="../index.html">Início</a></li>
+                        <li><a href="catalog.html">Catálogo</a></li>
+                        <li><a href="about.html">Sobre</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="catalog.html?category=Cremes">Cremes</a></li>
+                        <li><a href="catalog.html?category=Hidratantes">Hidratantes</a></li>
+                        <li><a href="catalog.html?category=Séruns">Séruns</a></li>
+                        <li><a href="catalog.html?category=Máscaras">Máscaras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Redes Sociais</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harmonia Cosméticos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/shared.js"></script>
+    <script src="../js/catalog.js"></script>
+</body>
+
+</html>
